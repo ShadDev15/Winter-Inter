@@ -317,4 +317,4 @@ _Are you ready to take on the challenge and compete against your friends in this
 
 _If you run into any issues or have questions, ideas, or concerns;  please email us!_
 
-Copyright (c) 2022 Joseph Jackson - Helen Lehrer - Patty Otero - Spencer Dennis
+Copyright (c) 2022
